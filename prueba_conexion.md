@@ -1,3 +1,3 @@
 # Prueba de conexión
 
-Archivo temporal para comprobar los permisos de escritura del conector de ChatGPT.
+Creación y modificación verificadas mediante el conector de ChatGPT. Archivo de prueba temporal.
