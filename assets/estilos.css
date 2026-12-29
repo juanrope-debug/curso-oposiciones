@@ -3,3 +3,16 @@
 @media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:16px 28px}.sidebar{position:static;max-height:none;overflow:visible}.sidebar nav ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:3px}.sidebar .other{display:none}.hero-inner{padding-block:18px}.brand{padding-block:12px}.topnav a{font-size:.88rem;padding:6px 9px}.sidebar a{padding:8px}.sidebar h2{margin-bottom:6px}.card{margin-bottom:15px}.table-wrap{max-height:65vh}.table-wrap table{font-size:.87rem}.first-header td:first-child,.first-header th:first-child{max-width:130px;min-width:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;font-size:10pt;color:#000}header.site-header,.sidebar,.toolbar,.nav-footer,.site-footer,.skip,.no-print{display:none!important}.hero{background:white;border:0}.hero-inner,.wrap{max-width:none;padding:0}.layout{display:block}.card{border:0;box-shadow:none;padding:0;margin:0 0 18pt}.callout,.callout-warn{background:#fff;color:#000;border:1px solid #777}h1,h2,h3,h4,a{color:#000}h2,h3,h4{break-after:avoid}table{font-size:8pt;min-width:0!important}th,td{padding:5px;position:static!important}thead{display:table-header-group}.table-wrap{overflow:visible;max-height:none;border:0}.first-header th:first-child,.first-header td:first-child{position:static;min-width:0;max-width:none}tr{break-inside:avoid}summary{background:white;color:#000}a{text-decoration:none}details{break-inside:auto}}
 @media screen and (min-width:851px){.table-wrap.wide,.table-wrap.very-wide{max-height:70vh}}
+
+/* Portada y páginas de módulo: comparten la identidad y la navegación del sitio. */
+.course-main{padding-block:26px 48px}
+.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:18px}
+.module-card{display:flex;flex-direction:column;align-items:flex-start;padding:20px;min-width:0}
+.module-card h3{margin:0 0 8px}
+.module-card p{flex:1}
+.module-card .btn{margin-top:5px}
+.learning-steps{padding-left:1.55rem}
+.learning-steps li{padding-left:.2rem;margin-bottom:.65rem}
+@media(max-width:850px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.module-grid{grid-template-columns:minmax(0,1fr)}.course-main{padding-block:16px 30px}.module-card{padding:16px}}
+@media print{.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-main{padding:0}.module-card{break-inside:avoid}}
